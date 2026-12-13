@@ -59,7 +59,7 @@ flowchart LR
   G --> R["Independent reviewer<br/><i>never sees the<br/>author's reasoning</i>"]
   R --> P["Real screens with demo data<br/><i>published for my approval</i>"]
   P --> D(["Production"])
-  P -. "money, customer-facing text,<br/>login, migrations" .-> Y{{"My explicit yes"}}
+  P -.->|"money, customer-facing text,<br/>login, migrations"| Y{{"My explicit yes"}}
   Y --> D
 ```
 
